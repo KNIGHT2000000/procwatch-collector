@@ -75,4 +75,4 @@ uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 
 This is the collector half of a two-service system.
 The Java dashboard client lives at:
-→ [procwatch-client](https://github.com/KNIGHT2000000/procwatch-client)
+→ [procwatch-client](https://github.com/KNIGHT2000000/procwatch-client-)
